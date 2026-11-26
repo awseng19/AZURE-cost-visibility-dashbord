@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Azure Functions / local settings (may contain secrets)
+local.settings.json
+*.env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
